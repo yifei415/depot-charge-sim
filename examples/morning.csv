@@ -1,0 +1,4 @@
+bus,arrival,departure,energy_kwh,max_kw
+A,0,90,40,60
+B,10,40,25,60
+C,15,85,12,30
